@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://hafez-1ny.pages.dev/sitemap.xml

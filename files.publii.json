@@ -1,0 +1,227 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "51bed05bbf8974326125874fd146142b"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/mrw",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/mrw/index.html",
+        "type": "file",
+        "md5": "e1570cea9133b203c5f14134b723e414"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "48ae27000082107c4394ca3221f818cb"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "cee0979349a1533fb404c82e732fd0f1"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "b78e7c005ca0f6c9f76015b4479aeafe"
+    },
+    {
+        "path": "learn-the-quran-online-a-modern-way-to-connect-with-allahs-words",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-the-quran-online-a-modern-way-to-connect-with-allahs-words/index.html",
+        "type": "file",
+        "md5": "6179a086d4d52c3dc59af9b8573f3b45"
+    },
+    {
+        "path": "learn-the-quran-online-bringing-the-book-of-allah-closer-to-your-heart",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-the-quran-online-bringing-the-book-of-allah-closer-to-your-heart/index.html",
+        "type": "file",
+        "md5": "ad659ea16cb250a773bac68d15ca5026"
+    },
+    {
+        "path": "learn-the-quran-online-your-path-to-divine-knowledge-and-inner-peace",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-the-quran-online-your-path-to-divine-knowledge-and-inner-peace/index.html",
+        "type": "file",
+        "md5": "bdce75f96b7e9e7259e3955131b4a1ad"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/mwqaa-mSHf.jpg",
+        "type": "file",
+        "md5": "a8992742f26a36e38fac82ce859083f0"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/mwqaa-mSHf-2xl.jpg",
+        "type": "file",
+        "md5": "1cf4bc2e7b82de1bcfc61aca720b17dc"
+    },
+    {
+        "path": "/media/website/responsive/mwqaa-mSHf-lg.jpg",
+        "type": "file",
+        "md5": "1cf4bc2e7b82de1bcfc61aca720b17dc"
+    },
+    {
+        "path": "/media/website/responsive/mwqaa-mSHf-md.jpg",
+        "type": "file",
+        "md5": "cd4487b907be4caaa2b59256c57afcd5"
+    },
+    {
+        "path": "/media/website/responsive/mwqaa-mSHf-sm.jpg",
+        "type": "file",
+        "md5": "630efcf7cfd8d27f3fcda15e79754bb1"
+    },
+    {
+        "path": "/media/website/responsive/mwqaa-mSHf-xl.jpg",
+        "type": "file",
+        "md5": "1cf4bc2e7b82de1bcfc61aca720b17dc"
+    },
+    {
+        "path": "/media/website/responsive/mwqaa-mSHf-xs.jpg",
+        "type": "file",
+        "md5": "d5a87cd1093575299a9d6bd2982a05bb"
+    },
+    {
+        "path": "quran-class-online-learn-reflect-and-grow-spiritually",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-class-online-learn-reflect-and-grow-spiritually/index.html",
+        "type": "file",
+        "md5": "83a90b0dfdcc75509589ae4624b1dbf6"
+    },
+    {
+        "path": "quran-class-online-the-easiest-way-to-learn-and-connect-with-the-words-of-allah",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-class-online-the-easiest-way-to-learn-and-connect-with-the-words-of-allah/index.html",
+        "type": "file",
+        "md5": "80ab7ad6f63624aeca2410c64ddea74e"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "b068ff118ddd595be809c01ee27c6a86"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "e41ef45ec01d7fc34068763a7ec600e9"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "26e6cd18b1be427677f743f7614b4388"
+    }
+]
